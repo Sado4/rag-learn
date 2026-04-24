@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Chroma persistent index (regeneratable by running phase3_chroma.py)
+chroma_db/
+
+# IDE
+.claude/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
